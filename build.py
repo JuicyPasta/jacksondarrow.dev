@@ -46,7 +46,7 @@ def card(app, ios, android):
     e = html.escape
     links = []
     if ios:
-        links.append(f'<a class="btn" href="https://apps.apple.com/app/id{app["ios"]}">iPhone</a>')
+        links.append(f'<a class="btn" href="https://apps.apple.com/app/id{app["ios"]}?pt=126820905&amp;ct=web-jacksondarrow&amp;mt=8">iPhone</a>')
     if android:
         links.append(f'<a class="btn" href="https://play.google.com/store/apps/details?id={app["android"]}">Android</a>')
     if app.get("web"):
@@ -55,7 +55,7 @@ def card(app, ios, android):
     if ios or android:
         parts = []
         if ios:
-            parts.append(f'<a href="https://apps.apple.com/app/id{app["ios"]}?action=write-review">rate on iPhone</a>')
+            parts.append(f'<a href="https://apps.apple.com/app/id{app["ios"]}?pt=126820905&amp;ct=web-jacksondarrow-review&amp;mt=8&amp;action=write-review">rate on iPhone</a>')
         if android:
             parts.append(f'<a href="https://play.google.com/store/apps/details?id={app["android"]}&showAllReviews=true">rate on Android</a>')
         rate = f'<p class="rate">{" · ".join(parts)}</p>'
