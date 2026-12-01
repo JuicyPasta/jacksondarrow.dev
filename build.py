@@ -79,7 +79,13 @@ def build():
         android = bool(app.get("android")) and android_live(app["android"])
         rows.append((not (ios or android), app, ios, android))
     rows.sort(key=lambda r: r[0])  # live apps first, apps.json order within each group
-    cards = "\n".join(card(a, i, d) for _, a, i, d in rows)
+    live = [card(a, i, d) for soon, a, i, d in rows if not soon]
+    soon = [card(a, i, d) for s, a, i, d in rows if s]
+    cards = ""
+    if live:
+        cards += '  <ul>\n' + "\n".join(live) + "\n  </ul>\n"
+    if soon:
+        cards += '  <h2 class="group">Coming soon</h2>\n  <ul class="upcoming">\n' + "\n".join(soon) + "\n  </ul>\n"
     template = (ROOT / "template.html").read_text()
     return template.replace("<!--APPS-->", cards), [
         f"{a['name']}: ios={'live' if i else 'no'} android={'live' if d else 'no'}" for _, a, i, d in rows
