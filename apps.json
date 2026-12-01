@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Jetcalm",
+    "blurb": "Turbulence forecast for your flight. Made for nervous flyers.",
+    "icon": "icons/jetcalm.png",
+    "ios": "6838153728",
+    "android": "com.jacksondarrow.jetcalm",
+    "web": "https://juicypasta.github.io/jetcalm/"
+  },
+  {
+    "name": "DangoChains",
+    "blurb": "Daily Japanese word puzzle. Chain kanji into words.",
+    "icon": "icons/dangochains.png",
+    "ios": "6757343508",
+    "android": "com.jacksondarrow.dangochains",
+    "web": "https://dangochains.com/play/"
+  },
+  {
+    "name": "YomuNews",
+    "blurb": "Short Japanese news articles at your JLPT level.",
+    "icon": "icons/yomunews.jpg",
+    "ios": "6752134112",
+    "android": null,
+    "web": null
+  },
+  {
+    "name": "Latecup",
+    "blurb": "Map of coffee shops that are open late.",
+    "icon": "icons/latecup.png",
+    "ios": "6839014629",
+    "android": "com.jacksondarrow.latecup",
+    "web": "https://latecup.app/"
+  },
+  {
+    "name": "Solei",
+    "blurb": "UV index and a sun-safe tan timer. Free, no weekly paywall.",
+    "icon": "icons/solei.png",
+    "ios": "6838112156",
+    "android": "com.jacksondarrow.solei",
+    "web": "https://juicypasta.github.io/solei/"
+  },
+  {
+    "name": "Prefetch",
+    "blurb": "Offline Hacker News reader for flights and the subway.",
+    "icon": "icons/prefetch.png",
+    "ios": "6838157855",
+    "android": "com.jacksondarrow.prefetch",
+    "web": "https://juicypasta.github.io/prefetch/"
+  },
+  {
+    "name": "Rotinia",
+    "blurb": "GLP-1 shot tracker. Doses, reminders, weight.",
+    "icon": "icons/rotinia.png",
+    "ios": "6838128762",
+    "android": "com.jacksondarrow.rotinia",
+    "web": "https://juicypasta.github.io/rotinia/"
+  }
+]
