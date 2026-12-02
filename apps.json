@@ -54,5 +54,13 @@
     "ios": "6838128762",
     "android": "com.jacksondarrow.rotinia",
     "web": "https://juicypasta.github.io/rotinia/"
+  },
+  {
+    "name": "Macrospot",
+    "blurb": "Macro tracker. Snap your food, a receipt or a label and it logs the macros.",
+    "icon": "icons/macrospot.png",
+    "ios": "6841261589",
+    "android": null,
+    "web": "https://juicypasta.github.io/macrospot/"
   }
 ]
