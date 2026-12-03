@@ -45,7 +45,8 @@
     "icon": "icons/prefetch.png",
     "ios": "6838157855",
     "android": "com.jacksondarrow.prefetch",
-    "web": "https://juicypasta.github.io/prefetch/"
+    "web": "https://juicypasta.github.io/prefetch/",
+    "hold": "until 1.0.1 is the live iOS version (Projects BACKLOG #104: no store link while 1.0.0 can lose a saved thread); remove this line then"
   },
   {
     "name": "Rotinia",

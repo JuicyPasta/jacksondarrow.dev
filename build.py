@@ -77,6 +77,9 @@ def build():
     for app in apps:
         ios = bool(app.get("ios")) and ios_live(app["ios"])
         android = bool(app.get("android")) and android_live(app["android"])
+        if app.get("hold"):  # e.g. "until 1.0.1 is live": no store link yet, even though the store has it
+            print(f"{app['name']}: held ({app['hold']})")
+            ios = android = False
         rows.append((not (ios or android), app, ios, android))
     rows.sort(key=lambda r: r[0])  # live apps first, apps.json order within each group
     live = [card(a, i, d) for soon, a, i, d in rows if not soon]
