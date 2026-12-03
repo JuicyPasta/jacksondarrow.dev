@@ -13,7 +13,7 @@
     "icon": "icons/dangochains.png",
     "ios": "6757343508",
     "android": "com.jacksondarrow.dangochains",
-    "web": "https://dangochains.com/play/"
+    "web": "https://dangochains.com/"
   },
   {
     "name": "YomuNews",
@@ -21,7 +21,7 @@
     "icon": "icons/yomunews.jpg",
     "ios": "6752134112",
     "android": null,
-    "web": "https://juicypasta.github.io/YomuNews-Landing-Page/"
+    "web": "https://yomunews.ottoapp.dev/"
   },
   {
     "name": "Latecup",
@@ -37,7 +37,7 @@
     "icon": "icons/solei.png",
     "ios": "6838112156",
     "android": "com.jacksondarrow.solei",
-    "web": "https://juicypasta.github.io/solei/"
+    "web": "https://solei.ottoapp.dev/"
   },
   {
     "name": "Prefetch",
@@ -45,7 +45,7 @@
     "icon": "icons/prefetch.png",
     "ios": "6838157855",
     "android": "com.jacksondarrow.prefetch",
-    "web": "https://juicypasta.github.io/prefetch/",
+    "web": "https://prefetch.ottoapp.dev/",
     "hold": "until 1.0.1 is the live iOS version (Projects BACKLOG #104: no store link while 1.0.0 can lose a saved thread); remove this line then"
   },
   {
@@ -54,7 +54,7 @@
     "icon": "icons/rotinia.png",
     "ios": "6838128762",
     "android": "com.jacksondarrow.rotinia",
-    "web": "https://juicypasta.github.io/rotinia/"
+    "web": "https://rotinia.ottoapp.dev/"
   },
   {
     "name": "Macrospot",
@@ -62,6 +62,6 @@
     "icon": "icons/macrospot.png",
     "ios": "6841261589",
     "android": null,
-    "web": "https://juicypasta.github.io/macrospot/"
+    "web": "https://macrospot.ottoapp.dev/"
   }
 ]
