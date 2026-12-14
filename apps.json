@@ -63,5 +63,45 @@
     "ios": "6841261589",
     "android": null,
     "web": "https://macrospot.ottoapp.dev/"
+  },
+  {
+    "name": "ResidencyLog",
+    "blurb": "A day log for state tax residency.",
+    "icon": "icons/residencylog.png",
+    "ios": "6842460358",
+    "android": null,
+    "web": "https://juicypasta.github.io/residencylog/"
+  },
+  {
+    "name": "Lapsebook",
+    "blurb": "A photo timelapse you add to on a schedule.",
+    "icon": "icons/lapsebook.png",
+    "ios": "6843141045",
+    "android": null,
+    "web": "https://lapsebook.ottoapp.dev/"
+  },
+  {
+    "name": "Kickwerk",
+    "blurb": "A pad drum machine for techno loops on iPhone and iPad.",
+    "icon": "icons/kickwerk.png",
+    "ios": "6845179329",
+    "android": null,
+    "web": "https://juicypasta.github.io/kickwerk/"
+  },
+  {
+    "name": "Wordspar",
+    "blurb": "A trainer for word hunt games.",
+    "icon": "icons/wordspar.png",
+    "ios": "6845309465",
+    "android": null,
+    "web": "https://juicypasta.github.io/wordspar/"
+  },
+  {
+    "name": "Both Halves",
+    "blurb": "Cut a flatworm, grow two.",
+    "icon": "icons/bothhalves.png",
+    "ios": "6846634185",
+    "android": null,
+    "web": "https://juicypasta.github.io/bothhalves/"
   }
 ]
