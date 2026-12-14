@@ -9,7 +9,7 @@ python3 build.py
 python3 -m unittest test_build   # the holds below, stores stubbed, no network
 ```
 
-The review watcher (`Projects/scripts/app-review-watch.py`, every 15 minutes) runs it when an app goes on sale or a new version does, until the committed page links the app (up to 3 days), and commits and pushes `index.html`. Otherwise run it by hand after an app first goes on sale, and commit and push if it prints `index.html updated`.
+The hourly site sync (`Projects/scripts/sync_sites.py`, runner job `sites-sync`) keeps `apps.json` and `icons/` synced with `AppKit/release/apps.yml`, upgrades `juicypasta.github.io/<slug>/` links to `<slug>.ottoapp.dev` once live, runs `build.py` (App Store + Google Play), and commits and pushes any change. The review watcher (`Projects/scripts/app-review-watch.py`, every 15 minutes) also rebuilds and pushes `index.html` right after an iOS release goes on sale (up to 3 days).
 
 To keep an app's store buttons off, in its `apps.json` entry:
 
