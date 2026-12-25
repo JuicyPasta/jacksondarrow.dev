@@ -40,15 +40,6 @@
     "web": "https://solei.ottoapp.dev/"
   },
   {
-    "name": "Prefetch",
-    "blurb": "Offline Hacker News reader for flights and the subway.",
-    "icon": "icons/prefetch.png",
-    "ios": "6838157855",
-    "android": "com.jacksondarrow.prefetch",
-    "web": "https://prefetch.ottoapp.dev/",
-    "hold_below": "1.0.1"
-  },
-  {
     "name": "Rotinia",
     "blurb": "GLP-1 shot tracker. Doses, reminders, weight.",
     "icon": "icons/rotinia.png",
